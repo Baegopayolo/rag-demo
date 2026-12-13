@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+secrets.toml
+secrets.toml.*
+!.streamlit/secrets.toml.example
+.venv/
+mychroma/
+__pycache__/
+*.pyc
+*.log
